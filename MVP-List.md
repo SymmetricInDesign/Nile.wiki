@@ -13,9 +13,9 @@
 * Users can filter by category
 * Users can sort by price
 ## 5. Cart (2 days)
-* Registered users can add items to their cart
+* Users can add items to their cart
 * Registered users can checkout the cart to compile their desired items into an order
-## 6. User Reviews
+## 6. User Reviews (1 day)
 * All reviews for the item will be available on the show page for the product
 * Registered users can create, edit, and delete reviews
 ## 7. Production README (1 day)
