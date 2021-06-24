@@ -1,6 +1,6 @@
 Welcome to the Nile wiki!
 
-#Nile Proposal
+# Nile Proposal
 
 [Nile Live Demo]()
 
