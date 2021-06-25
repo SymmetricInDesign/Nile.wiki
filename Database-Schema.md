@@ -33,8 +33,9 @@
 |owner_id	     |       integer       |     not null, foreign key, indexed           |
 |total_price   	 |       decimal (7,2)	   |     not null       |
 |item_count     |	    integer	       |     not null       |
-* A User has one cart
-* A cart has many cart items
+
+* has one owner
+* has many cart items
 
 ## Cart Items
 |column name	 |       data type     |  	details             |
