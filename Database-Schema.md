@@ -8,6 +8,7 @@
 | email           | string    | not null, unique, indexed |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed         |
+
 A user: 
 * has many sold products 
 * has many reviews
