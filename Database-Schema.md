@@ -7,4 +7,19 @@
 | username        | string    | not null, unique, indexed |
 | email           | string    | not null, unique, indexed |
 | password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed          |
+| session_token   | string    | not null, indexed         |
+
+## Products
+|column name	 |       data type     |  	details             |
+|-------------|---------------------|---------------------------|
+|id           |   	integer	       |     not null, primary key  |
+|name	     |       string	       |     not null               |
+|details      |	    string	       |     not null               |
+|seller_id	 |       string	       |     not null               |
+|price	     |      decimal(6,2)   |     not null               |
+|category	 |       string	       |     not null               |
+
+## Carts
+
+## Reviews
+
