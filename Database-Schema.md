@@ -22,4 +22,9 @@
 ## Carts
 
 ## Reviews
-
+|column name	 |       data type     |  	details             |
+|-------------|---------------------|---------------------------|
+|id           |   	integer	       |     not null, primary key  |
+|author_id	     |       string	       |     not null               |
+|product_id	 |       string	       |     not null               |
+|rating      |	    decimal (2,1)	       |     not null               |
