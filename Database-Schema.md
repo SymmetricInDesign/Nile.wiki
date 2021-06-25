@@ -9,7 +9,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed         |
 
-A user: 
+A User: 
 * has many sold products 
 * has many reviews
 * has one cart
@@ -23,8 +23,10 @@ A user:
 |seller_id	 |       string	       |     not null, foreign key, indexed               |
 |price	     |      decimal(6,2)   |     not null               |
 |category	 |       string	       |     not null               |
-* A product has many reviews
-* A product belongs to a user
+
+A Product: 
+* has many reviews
+* belongs to a user
 
 ## Carts
 |column name	 |       data type     |  	details             |
@@ -53,5 +55,6 @@ A user:
 |author_id	     |       integer	       |     not null, foreign key, indexed               |
 |product_id	 |       integer	       |     not null, foreign key, indexed               |
 |rating      |	    decimal (2,1)	       |     not null               |
-* a review belongs to a user
-* a review belongs to a product
+A Review: 
+* belongs to a user
+* belongs to a product
