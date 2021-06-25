@@ -55,6 +55,7 @@ A Product:
 |author_id	     |       integer	       |     not null, foreign key, indexed               |
 |product_id	 |       integer	       |     not null, foreign key, indexed               |
 |rating      |	    decimal (2,1)	       |     not null               |
+
 A Review: 
 * belongs to a user
 * belongs to a product
