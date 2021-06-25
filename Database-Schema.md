@@ -20,11 +20,25 @@
 |category	 |       string	       |     not null               |
 
 ## Carts
+|column name	 |       data type     |  	details             |
+|-------------|---------------------|---------------------------|
+|id           |   	integer	       |     not null, primary key  |
+|owner_id	     |       integer       |     not null           |
+|total_price   	 |       decimal (7,2)	   |     not null       |
+|item_count     |	    integer	       |     not null       |
+
+## Cart Items
+|column name	 |       data type     |  	details             |
+|-------------|---------------------|---------------------------|
+|id           |   	integer	       |     not null, primary key  |
+|product_id	     |       integer       |     not null           |
+|total_price   	 |       decimal (7,2)	   |     not null       |
+|quantity    |	    integer	       |     not null               |
 
 ## Reviews
 |column name	 |       data type     |  	details             |
 |-------------|---------------------|---------------------------|
 |id           |   	integer	       |     not null, primary key  |
-|author_id	     |       string	       |     not null               |
-|product_id	 |       string	       |     not null               |
+|author_id	     |       integer	       |     not null               |
+|product_id	 |       integer	       |     not null               |
 |rating      |	    decimal (2,1)	       |     not null               |
