@@ -19,7 +19,7 @@
 |id           |   	integer	       |     not null, primary key  |
 |name	     |       string	       |     not null               |
 |details      |	    string	       |     not null               |
-|seller_id	 |       string	       |     not null, foreign key, indexed               |
+|seller_id	 |       integer       |     not null, foreign key, indexed               |
 |price	     |      decimal(6,2)   |     not null               |
 |category	 |       string	       |     not null               |
 
