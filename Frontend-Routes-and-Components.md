@@ -10,7 +10,7 @@
    * `NewUserForm`
 * `/categories`
    * `CategoryIndex`
-      * 'CategoryItem'
+      * `CategoryItem`
 * `/categories/:categoryId`
    * `Category`
 * `/cart`
