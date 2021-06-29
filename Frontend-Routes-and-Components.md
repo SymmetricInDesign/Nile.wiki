@@ -2,6 +2,7 @@
 
 * `/`
    * `ProductsIndex`
+      * `ProductsIndexItem`
    * `SearchForm`
 * `/login`
    * `NewSessionForm`
@@ -9,6 +10,7 @@
    * `NewUserForm`
 * `/categories`
    * `CategoryIndex`
+      * 'CategoryItem'
 * `/categories/:categoryId`
    * `Category`
 * `/cart`
