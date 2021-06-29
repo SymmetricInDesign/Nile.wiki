@@ -15,6 +15,11 @@
    * `Category`
 * `/cart`
    * `Cart`
+      * `ProductIndexItem`
+* `/checkout`
+   * `CheckoutForm`
+   * `CartItemsIndex`
+      * `ProductIndexItem`
 * `/products/productId`
    * `ProductDetails`
       * `ReviewsContainer`
