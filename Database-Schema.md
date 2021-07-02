@@ -21,7 +21,7 @@
 |name	     |       string	       |     not null               |
 |details      |	    string	       |     not null               |
 |price	     |      decimal(6,2)   |     not null               |
-|category	 |       string	       |     not null               |
+|category_id	 |       integer	       |     not null, foreign key, indexed               |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * has many reviews
