@@ -25,7 +25,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * has many reviews
-* belongs to a user
+* belongs to a category
 
 ## Categories
 |column name	 |       data type     |  	details             |
