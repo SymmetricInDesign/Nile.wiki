@@ -13,18 +13,19 @@
 
 `categories`
 * `GET /api/categories` - fetch all categories
-* `GET /api/categories/:id` - fetch a specific category
+* `GET /api/categories/:categoryId` - fetch a specific category
 
-`cart`
-* `GET /api/cart/:cartId` - get current user's cart (or guest's cart, if null session cart functionality is added)
-* `PATCH /api/cart/:cartId` - update cart
+`cart items`
+* `GET /api/users/:userId/cartItems` - fetch all of a user's cart items.
+* `GET /api/users/:userId/cartItems/:cartItemId` - fetch a specific cart item
+* `POST /api/users/:userId/cartItems` - add an item to the cart
+* `PATCH /api/users/:userId/cartItems/:cartItemId` - update the cart item's quantity (if reduced to 0 will be deleted instead)
+* `DELETE /api/users/:userId/cartItems/:cartItemId` - delete an item from the cart
+
 
 `products`
 * `GET /api/products` - get all products
 * `GET /api/products/:productId` - get a specific product
-* `POST /api/products` - list a product for sale
-* `PATCH /api/products/productId` - update a specific product
-* `DELETE /api/products/:productId` - unlist a specific product 
 
 `reviews`
 * `GET /api/:productId/reviews` - get all reviews for a product
