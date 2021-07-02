@@ -1,4 +1,3 @@
-```javascript
 {   
     entities: {
         products: {
@@ -46,16 +45,16 @@
                 body: "Broke as soon as I sat in it. Very soft landing though! D+!",
                 rating: 1.5
             }
-        }
+        },
         categories: {
             1: {
                 id: 1,
-                name: "Furniture"
+                name: "Furniture",
                 description: "For all of your furniture needs"
             },
             2: {
                 id: 2,
-                name: "Electronics"
+                name: "Electronics",
                 description: "For all of your streaming, gaming, and working needs"
             }
         },
