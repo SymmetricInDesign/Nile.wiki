@@ -1,9 +1,9 @@
 # Backend Routes
 
-##HTML
+## HTML
 * `GET` / `StaticPagesController#root` - renders the root component
 
-##API ENDPOINTS
+## API ENDPOINTS
 `users`
 * `POST /api/users` - Sign Up
 
