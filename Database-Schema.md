@@ -47,6 +47,7 @@
 | created_at      | datetime             |          not null                     |
 | updated_at      | datetime             |          not null                     |
 * belongs to a user
+* belongs to a product
 
 ## Reviews
 |column name	 |       data type     |  	details             |
