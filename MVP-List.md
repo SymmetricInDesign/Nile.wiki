@@ -18,7 +18,7 @@
 * Does not have its own table in the database and is simply a component that compiles all of the user's cart items.
 ## 6. User Reviews (1 day - 7/15/2021)
 * All reviews for the item will be available on the show page for the product
-* Registered users can create, edit, and delete reviews
+* Logged-in Users can create new reviews and edit and delete their own reviews
 ## 7. Production README (1 day - 7/16/2021)
 ## 8. BONUS: Users can list products for sale
 * Will need to add a seller_id to products and add CRUD functionality for products.
