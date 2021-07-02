@@ -20,7 +20,7 @@
 * All reviews for the item will be available on the show page for the product
 * Registered users can create, edit, and delete reviews
 ## 7. Production README (1 day - 7/16/2021)
-## 8. BONUS: Users can list products for sale (2 days)
+## 8. BONUS: Users can list products for sale
 * Will need to add a seller_id to products and add CRUD functionality for products.
 ## 9. BONUS: Logged-out users can still compile a cart, but cannot check out.
 * Would need to link cart items to session without a current user.
