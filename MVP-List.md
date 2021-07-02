@@ -13,9 +13,9 @@
 * Users can filter by category
 * Users can sort by price
 ## 5. Cart (2 days - 7/14/2021)
-* Users can add items to their cart
-* Registered users can checkout the cart to compile their desired items into an order
-* Does not have its own table in the database and is simply a view.
+* Logged-in Users can add items to their cart
+* Logged-in users can checkout the cart to compile their desired items into an order
+* Does not have its own table in the database and is simply a component that compiles all of the user's cart items.
 ## 6. User Reviews (1 day - 7/15/2021)
 * All reviews for the item will be available on the show page for the product
 * Registered users can create, edit, and delete reviews
