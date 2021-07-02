@@ -6,7 +6,6 @@
                 id: 1,
                 name: "32-inch Smart HD TV",
                 details: "this smart tv delivers 1080p FHD resolution",
-                seller_id: 15,
                 price: 342.99,
                 category: 'Electronics'
             },
@@ -14,9 +13,8 @@
                 id: 2,
                 name: "Mesh Task Computer Chair with 2-Way Adjustable Arms",
                 details: "This ergonomic chair helps you work more comfortably and with great support",
-                seller_id: 25,
                 price: 130.29,
-                category: 'Home and Kitchen'
+                category: 'Furniture'
             }
         },
         users: {
@@ -36,35 +34,36 @@
                 id: 1,
                 author_id: 15,
                 product_id: 1,
+                title: "Great product",
+                body: "Amazing picture quality at an affordable price.",
                 rating: 4.5
             },
             2: {
                 id: 2,
                 author_id: 15,
                 product_id: 2,
-                rating: 2.0
+                title: "Trash chair",
+                body: "Broke as soon as I sat in it. Very soft landing though! D+!",
+                rating: 1.5
             }
         }
-        carts: {
+        categories: {
             1: {
                 id: 1,
-                owner_id: 15,
-                total_price: 45.72,
-                item_count: 2
+                name: "Furniture"
+                description: "For all of your furniture needs"
             },
             2: {
                 id: 2,
-                owner_id: 25,
-                total_price: 6456.37,
-                item_count: 15
+                name: "Electronics"
+                description: "For all of your streaming, gaming, and working needs"
             }
         },
         cart_items: {
             1: {
                 id: 1,
-                cart_id: 1,
+                user_id: 1,
                 product_id: 2,
-                total_price: 260.58,
                 quantity: 2
             }
         }
