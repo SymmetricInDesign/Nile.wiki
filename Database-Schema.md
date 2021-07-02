@@ -42,7 +42,7 @@
 |----------------|-----------------------|---------------------------------------|
 |    id        |   	integer	         |     not null, primary key             |
 |  user_id      |   	integer	         |     not null, foreign key, indexed    |
-|  product_id  |       integer           |     not null                          |
+|  product_id  |       integer           |     not null, foreign key, indexed    |
 |  quantity    |	    integer	 |     not null                          |
 | created_at      | datetime             |          not null                     |
 | updated_at      | datetime             |          not null                     |
@@ -56,7 +56,7 @@
 |product_id	 |       integer	       |     not null, foreign key, indexed               |
 |title      |	    string	       |                         |
 |body      |	    string	       |                         |
-|rating      |	    decimal (2,1)	       |     not null               |
+|rating      |	    decimal (2,1)	       |                   |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
