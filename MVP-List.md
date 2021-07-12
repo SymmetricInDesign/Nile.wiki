@@ -1,7 +1,6 @@
 # MVPs
 
-## 1. Live Hosting (0.5 days - 7/2/2021)
-* To be hosted on Heroku
+## 1. Live Hosting (0.5 days - 7/2/2021)* To be hosted on Heroku
 ## 2. User sign up, sign in, authentication, and demo login (2 days - 7/6/2021)
 * Users can sign up, log in, log out, with full authentication and proper password security
 * Demo login allows quick runthrough of site functionality
